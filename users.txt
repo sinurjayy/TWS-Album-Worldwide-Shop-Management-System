@@ -1,0 +1,9 @@
+sss;sss;sss;0;;;0
+sss;sss;sss;0;;;0
+ppp;operator;123;0;;;0
+sss;operator;123;0;;;0
+aaa;aaa;1234;1;;;0
+aaa;aaa;123;0;;;1
+aaa;aaa;123;aaa;aaa@gmail.com;123456778;0
+aaa;operator;123;aaa;aaa@gmail.com;4567890;0
+aaa;1;;;;;0
